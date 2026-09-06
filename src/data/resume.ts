@@ -2,14 +2,31 @@ import { Experience, Project, SkillCategory, Education, Achievement, Publication
 
 export const experiences: Experience[] = [
   {
+    company: 'Skeps Pvt. Ltd.',
+    role: 'Software Development Engineer-1 (Backend)',
+    duration: 'May 2026 - Current',
+    description: [
+      'Fintech & Lender Integrations: Architected and scaled core integration pipelines for tier-1 lending partners (GoodLeap, GreenSky), supporting real-time decisioning workflows and multi-lender schema normalization.',
+      'System Efficiency & Reliability: Engineered resilient retry/fallback mechanisms and streamlined payload processing for lender APIs, resolving critical integration bottlenecks and boosting transaction throughput by 35%.',
+      'Distributed Systems: Engineered an event-driven message queue pipeline to ingest asynchronous lender webhooks and credit updates, decoupling high-latency external callbacks from core checkout services.',
+      'Performance & Optimization: Optimized notification workflows by building an asynchronous RabbitMQ pipeline for OTP and multi-channel alerts, eliminating synchronous blocking calls and reducing delivery latency by 70%.'
+    ],
+    logo: '',
+    color: '#E23744', 
+
+ backgroundImage:
+    'https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=2070&auto=format&fit=crop'
+
+  },
+  {
     company: 'Nomia Pvt. Ltd.',
     role: 'SDE-I (Backend)',
     duration: 'July 2025 – Nov 2025',
     description: [
-      'Deployed and configured an AI-powered semantic search microservice using Docker, Weaviate, and FastAPI with scalable embedding pipelines for product categories. Ensured high data integrity and model accuracy through robust validation of vector embeddings.',
-      'Delivered intelligent, context-aware search capabilities that enhanced product match efficiency and increased user engagement by 60%.',
-      'Built low-level design (LLD) components for backend systems using TypeScript, including request/response contracts, repository layers, service abstractions, DTO mappers, and error-handling modules.',
-      'Delivered high-quality backend solutions by designing system architecture and developing APIs using Node.js, NestJS,Express.js, PostgreSQL, TypeScript, and microservices architecture, with CI/CD pipelines and Azure deployment.'
+      'Microservices: Engineered scalable FastAPI and Node.js microservices with vector-based semantic search and asynchronous embedding pipelines for high-throughput workloads.',
+      'Backend Development: Built request/response contracts, repository layers, service abstractions, DTO mappers, and error-handling modules using Python and TypeScript.',
+      'Performance Optimization: Optimized embedding pipelines and vector validation workflows, improving product-matching efficiency and increasing user engagement by 60%.',
+      'Tech Stack: Designed APIs and backend architecture using FastAPI, NestJS, Express.js, PostgreSQL, TypeScript, and Azure-based CI/CD pipelines.'
     ],
     logo: '',
     color: '#E23744', 
@@ -20,30 +37,30 @@ export const experiences: Experience[] = [
   },
   {
     company: 'TechPyro Pvt. Ltd.',
-    role: 'Software Development Engineer',
+    role: 'Software Development Engineer-1',
     duration: 'May 2024 – May 2025',
     description: [
-      'Developed RESTful APIs using Node.js achieving 20% faster response times by optimizing database queries and leveraging asynchronous processing for non-blocking operations.',
-      'Built a robust deployment pipeline by writing Dockerfiles and implementing CI/CD pipelines reducing deployment time by 30%.',
-      'Deployed and managed infrastructure across AWS, Azure, and GCP, supporting cross-cloud architecture and reducing vendor lock-in risks by 30%.',
-      'Participated in 10+ Agile sprint cycles, contributing to iterative feature delivery, performance optimizations, and continuous product improvements.'
+      'Backend Development: Developed RESTful APIs using Node.js and Python, improving response times by 20% through query optimization and asynchronous processing.',
+      'Cloud Infrastructure: Built Docker-based CI/CD pipelines that reduced deployment time by 30%, while managing scalable infrastructure across AWS, Azure, and GCP.',
+      'Agile Delivery: Contributed across 10+ Agile sprint cycles, delivering new features, performance improvements, and continuous product enhancements.',
+      'Technologies: Node.js, Express.js, Python, PostgreSQL, MySQL, AWS, REST APIs, JavaScript, and React.js.'
     ],
     logo: '',
     color: '#0F52BA', 
     backgroundImage: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop'
   },
-  {
-    company: 'TechPyro Pvt. Ltd.',
-    role: 'Software Development Engineer Intern',
-    duration: 'May 2023 – July 2023',
-    description: [
-      'Enhanced frontend of company\'s website using ReactJS, improving visual appeal and user experience.',
-      'Participated in 3+ Agile sprint cycles, contributing to iterative feature delivery, performance optimizations, and continuous product improvements.'
-    ],
-    logo: '',
-    color: '#8B5CF6',
-    backgroundImage: 'https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=2070&auto=format&fit=crop'
-  },
+  // {
+  //   company: 'TechPyro Pvt. Ltd.',
+  //   role: 'Software Development Engineer Intern',
+  //   duration: 'May 2023 – July 2023',
+  //   description: [
+  //     'Enhanced frontend of company\'s website using ReactJS, improving visual appeal and user experience.',
+  //     'Participated in 3+ Agile sprint cycles, contributing to iterative feature delivery, performance optimizations, and continuous product improvements.'
+  //   ],
+  //   logo: '',
+  //   color: '#8B5CF6',
+  //   backgroundImage: 'https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=2070&auto=format&fit=crop'
+  // },
   
 ];
 
@@ -78,11 +95,10 @@ export const projects: Project[] = [
 export const skills: Record<string, string[]> = {
   "Languages & Frameworks": [
     "Next.js", "Python", "Java", "C/C++", "JavaScript", 
-    "Node.js", "Flask", "ReactJS", "ExpressJS", "TypeScript"
+    "Node.js", "ReactJS", "ExpressJS", "TypeScript"
   ],
   "Backend & Systems": [
-    "REST", "gRPC", "Microservices", "System Design",
-    "Authentication (JWT, OAuth)",
+    "REST", "Microservices", "System Design",
     "Async Processing", "WebSockets"
   ],
   "Databases & Streaming": [
